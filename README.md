@@ -33,7 +33,9 @@ Get-FileHash .\CardKeyMaker.exe -Algorithm SHA256
 2. `CardKeyMaker.exe`로 카드키를 만듭니다.
 3. `RequestHub.exe`를 켜고 카드키와 비밀번호로 로그인합니다.
 4. 연결 메뉴에 라이브 주소를 넣습니다.
-5. OBS 브라우저 소스에 `http://127.0.0.1:8787/overlay`를 넣습니다.
+5. OBS 브라우저 소스에 `http://127.0.0.1:8787/overlay`를 넣습니다. 랜덤 돌리기 추첨 화면은 `http://127.0.0.1:8787/overlay/random`(1920×1080)입니다.
+
+여기까지가 이 PC 안에서 동작하는 기본 기능입니다. 시청자가 바깥에서 웹으로 신청하게 하는 신청 페이지, 시청자 YouTube 로그인, 고정 주소는 [추가 기능](docs/public.md)입니다.
 
 자세한 내용은 [사용 설명서](docs/index.md)를 보세요.
 
