@@ -13,7 +13,7 @@ Request Hub는 유튜브 라이브 채팅으로 들어오는 펌프 신청곡을
 3. [후원 신청](donations.md): 유튜브 슈퍼챗, 투네이션 글 후원과 룰렛, 확인 필요 처리
 4. [설정](settings.md): 신청, 알림, 함께하는 사람, 기타
 5. [방송 화면 꾸미기와 OBS](overlay.md): 프리셋, 블록, OBS 브라우저 소스, 랜덤 추첨 화면
-6. [외부 공개와 시청자 신청 페이지](public.md) (추가 기능): 임시 주소, 고정 주소(내 도메인), 시청자 로그인
+6. [외부 공개와 시청자 신청 페이지](public.md) (추가 기능): 고정 주소(내 도메인), 임시 주소, 시청자 로그인
 7. [보안과 자주 묻는 질문](security.md)
 
 ## 한눈에 보기
@@ -22,7 +22,7 @@ Request Hub는 유튜브 라이브 채팅으로 들어오는 펌프 신청곡을
 [YouTube 라이브 채팅] ──► Request Hub (내 PC, 포트 8787) ──► 관리자 화면 (브라우저)
 [투네이션 알림창]     ──┘                                 ├─► OBS 오버레이 (브라우저 소스)
                                                           └─► OBS 랜덤 추첨 화면 (/overlay/random)
-(추가 기능) 시청자 휴대폰 ──► 바깥 주소/request ──► cloudflared ──► Request Hub
+(추가 기능) 시청자 휴대폰 ──► 바깥 주소/request ──► 중계 프로그램(cloudflared 등) ──► Request Hub
 ```
 
 | 파일 | 하는 일 |
@@ -57,9 +57,9 @@ Request Hub는 **이 PC 안에서만 동작하는 기본 기능**과, 바깥 주
 
 | 기능 | 필요한 것 | 설명서 |
 |---|---|---|
-| 시청자 신청 페이지 (임시 주소) | `cloudflared` 프로그램 (무료, 가입 없음). 주소가 켤 때마다 바뀝니다. | [임시 주소로 열기](public.md#quick) |
-| 시청자 YouTube 로그인 | OAuth 클라이언트에 중계 페이지 등록, 테스트 사용자 | [시청자 로그인](public.md#viewer-login) |
-| 고정 주소 (내 도메인) | 도메인, Cloudflare 계정, 터널 토큰 | [고정 주소로 열기](public.md#fixed) |
+| 시청자 신청 페이지 | 바깥 주소를 이 PC로 넘겨주는 중계 프로그램 (Cloudflare 터널, ngrok, 내 서버 등) | [외부 공개](public.md) |
+| 시청자 YouTube 로그인 | OAuth 클라이언트에 리디렉션 URI 추가, 테스트 사용자 | [시청자 로그인](public.md#viewer-login) |
+| 고정 주소 (내 도메인) | 도메인, Cloudflare 계정, 이 PC에 cloudflared 서비스 설치 | [고정 주소로 열기](public.md#fixed) |
 
 ## 처음 한 번만 하는 일
 
@@ -72,7 +72,7 @@ Request Hub는 **이 PC 안에서만 동작하는 기본 기능**과, 바깥 주
 ## 방송할 때마다 하는 일
 
 1. `RequestHub.exe`를 켜고 카드키와 비밀번호로 [로그인](broadcast.md#login)합니다.
-2. 연결 메뉴에 [라이브 주소](broadcast.md#connect)를 넣습니다.
+2. **YouTube·로그인** 메뉴에 [라이브 주소](broadcast.md#connect)를 넣습니다.
 3. 필요하면 대기열의 **새 방송 시작**으로 지난 방송의 대기열과 완료 목록을 비웁니다.
 4. 곡을 시작할 때 대기열에서 **▶**를 누르고, 끝나면 **완료**를 누릅니다.
 5. 방송을 마치면 트레이 아이콘에서 **종료**를 누릅니다. API 키는 메모리에서 지워집니다.
