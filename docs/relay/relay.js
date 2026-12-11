@@ -18,7 +18,8 @@
   let allowed = false;
   try { const u = new URL(origin); allowed = u.protocol === 'https:' && u.origin === origin && !u.port && u.hostname.includes('.'); } catch { allowed = false; }
   if (!allowed) {
-    msg.textContent = '돌아갈 주소를 알 수 없습니다. 방송인이 알려 준 신청 페이지에서 다시 로그인해 주세요.';
+    msg.textContent = '돌아갈 주소를 알 수 없습니다. 방송인이 알려 준 신청 페이지에서 다시 로그인해 주세요.'
+      + (origin ? ' (받은 주소: ' + origin.slice(0, 120) + ')' : state ? ' (주소 정보를 읽지 못함)' : ' (주소 정보 없음)');
     return;
   }
   const next = new URL('/request/auth', origin);
