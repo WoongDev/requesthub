@@ -16,12 +16,19 @@
   // 고정 주소는 보통 /request/auth로 직접 받지만, 예전 설정이나 이전 버전 앱은 여전히 이 중계 페이지를 거치므로 막지 않습니다.
   // 코드는 Google에 등록한 방송인의 클라이언트 비밀번호와 PKCE 값이 함께 있어야 쓸 수 있어서, 다른 곳으로 가도 쓸모가 없습니다.
   let allowed = false;
-  try { const u = new URL(origin); allowed = u.protocol === 'https:' && u.origin === origin && !u.port && u.hostname.includes('.'); } catch { allowed = false; }
+  // 끝에 / 나 경로가 붙은 주소도 그 주소의 기본 부분(https://도메인)만 씁니다. http, 포트, 계정 정보가 붙은 값은 거부합니다.
+  let target = '';
+  try {
+    const u = new URL(origin.trim());
+    allowed = u.protocol === 'https:' && !u.port && !u.username && !u.password && u.hostname.includes('.');
+    if (allowed) target = u.origin;
+  } catch { allowed = false; }
   if (!allowed) {
-    msg.textContent = '돌아갈 주소를 알 수 없습니다. 방송인이 알려 준 신청 페이지에서 다시 로그인해 주세요.';
+    msg.textContent = '돌아갈 주소를 알 수 없습니다. 방송인이 알려 준 신청 페이지에서 다시 로그인해 주세요.'
+      + (origin ? ' (받은 주소: ' + origin.slice(0, 120) + ')' : state ? ' (주소 정보를 읽지 못함)' : ' (주소 정보 없음)');
     return;
   }
-  const next = new URL('/request/auth', origin);
+  const next = new URL('/request/auth', target);
   for (const key of ['state', 'code', 'error']) if (q.has(key)) next.searchParams.set(key, q.get(key));
   location.replace(next.toString());
 })();
