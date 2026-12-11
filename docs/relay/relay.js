@@ -16,12 +16,11 @@
   // 고정 주소는 보통 /request/auth로 직접 받지만, 예전 설정이나 이전 버전 앱은 여전히 이 중계 페이지를 거치므로 막지 않습니다.
   // 코드는 Google에 등록한 방송인의 클라이언트 비밀번호와 PKCE 값이 함께 있어야 쓸 수 있어서, 다른 곳으로 가도 쓸모가 없습니다.
   let allowed = false;
-  // 끝에 / 가 붙거나 대문자가 섞인 주소도 같은 주소로 봅니다. 경로, 포트, 계정 정보가 붙은 값은 거부합니다.
+  // 끝에 / 나 경로가 붙은 주소도 그 주소의 기본 부분(https://도메인)만 씁니다. http, 포트, 계정 정보가 붙은 값은 거부합니다.
   let target = '';
   try {
     const u = new URL(origin.trim());
-    allowed = u.protocol === 'https:' && !u.port && !u.username && !u.password && u.hostname.includes('.')
-      && (u.pathname === '/' || u.pathname === '') && !u.search && !u.hash;
+    allowed = u.protocol === 'https:' && !u.port && !u.username && !u.password && u.hostname.includes('.');
     if (allowed) target = u.origin;
   } catch { allowed = false; }
   if (!allowed) {
