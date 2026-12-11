@@ -12,8 +12,11 @@
     const head = state.split('.')[0].replace(/-/g, '+').replace(/_/g, '/');
     origin = new TextDecoder().decode(Uint8Array.from(atob(head + '==='.slice((head.length + 3) % 4)), c => c.charCodeAt(0)));
   } catch { origin = ''; }
-  // 고정 주소는 Request Hub가 그 주소의 /request/auth로 직접 받으므로, 여기서는 trycloudflare 임시 주소로만 돌려보냅니다.
-  const allowed = /^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/.test(origin);
+  // 임시 주소(trycloudflare)든 방송인의 고정 주소(내 도메인)든 https 주소면 그 주소의 /request/auth로만 돌려보냅니다.
+  // 고정 주소는 보통 /request/auth로 직접 받지만, 예전 설정이나 이전 버전 앱은 여전히 이 중계 페이지를 거치므로 막지 않습니다.
+  // 코드는 Google에 등록한 방송인의 클라이언트 비밀번호와 PKCE 값이 함께 있어야 쓸 수 있어서, 다른 곳으로 가도 쓸모가 없습니다.
+  let allowed = false;
+  try { const u = new URL(origin); allowed = u.protocol === 'https:' && u.origin === origin && !u.port && u.hostname.includes('.'); } catch { allowed = false; }
   if (!allowed) {
     msg.textContent = '돌아갈 주소를 알 수 없습니다. 방송인이 알려 준 신청 페이지에서 다시 로그인해 주세요.';
     return;
