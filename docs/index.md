@@ -15,6 +15,7 @@ Request Hub는 유튜브 라이브 채팅으로 들어오는 펌프 신청곡을
 5. [방송 화면 꾸미기와 OBS](overlay.md): 프리셋, 블록, OBS 브라우저 소스, 랜덤 추첨 화면
 6. [시청자 웹 신청](public.md) (선택): 고정 외부 주소, 시청자 로그인
 7. [보안과 자주 묻는 질문](security.md)
+8. [개인정보처리방침 (Privacy Policy)](privacy.md)
 
 ## 한눈에 보기
 
