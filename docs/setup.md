@@ -22,7 +22,7 @@ title: 준비하기
 
 ### 발급 순서
 
-왼쪽 그림을 보면서 한 단계씩 따라 하세요. 휴대폰에서는 설명 아래에 그림이 나옵니다. 빨간 네모가 누르거나 적을 곳입니다. 그림은 영어 화면이고, 한국어로 쓰는 분은 괄호 안의 이름을 찾으세요. 한국어 이름은 조금 다를 수 있으니 버튼의 위치도 함께 보세요. 사람마다 다른 이름이나 ID는 회색으로 가렸습니다.
+왼쪽 그림을 보면서 한 단계씩 따라 하세요. 휴대폰에서는 설명 아래에 그림이 나옵니다. 화면이 바뀌는 단계에서는 그림 위쪽에 전체 화면이, 아래쪽에 누를 곳을 크게 본 모습이 나옵니다. 그림을 누르면 더 크게 볼 수 있습니다. 빨간 네모가 누르거나 적을 곳입니다. 그림은 영어 화면이고, 한국어로 쓰는 분은 괄호 안의 이름을 찾으세요. 한국어 이름은 조금 다를 수 있으니 버튼의 위치도 함께 보세요. 사람마다 다른 이름이나 ID는 회색으로 가렸습니다.
 
 #### 가. Google Cloud에 들어가기
 
@@ -34,9 +34,9 @@ title: 준비하기
 Google에서 `gcp console`을 검색하고 **Google Cloud Console**을 누릅니다. 제목 위의 주소가 `cloud.google.com`인지 꼭 확인하세요. 검색이 어려우면 [이 링크](https://console.cloud.google.com/)를 누르고 3단계로 가도 됩니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![검색 결과에서 Google Cloud Console을 누르는 위치](images/public/key-01-search.png)
+[![검색 결과에서 Google Cloud Console을 누르는 위치](images/public/key-01-search.png)](images/public/key-01-search.png)
 
 </div>
 </div>
@@ -49,9 +49,9 @@ Google에서 `gcp console`을 검색하고 **Google Cloud Console**을 누릅니
 파란 **Go to my console** 버튼을 누릅니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![Go to my console 버튼](images/public/key-02-go-console.png)
+[![Go to my console 버튼](images/public/key-02-go-console.png)](images/public/key-02-go-console.png)
 
 </div>
 </div>
@@ -78,9 +78,9 @@ Google 로그인 화면이 나오면 **방송에 쓰는 Google 계정**으로 �
 프로젝트는 API 키를 담아 두는 상자라고 생각하면 됩니다. 왼쪽 위, **Google Cloud** 글자 옆의 버튼을 누릅니다. 그림에는 `My Project`라고 되어 있지만 사람마다 다릅니다. 처음이면 **Select a project (프로젝트 선택)** 라고 나옵니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![왼쪽 위의 프로젝트 버튼](images/public/key-03-project-menu.png)
+[![왼쪽 위의 프로젝트 버튼](images/public/key-03-project-menu.png)](images/public/key-03-project-menu.png)
 
 </div>
 </div>
@@ -93,9 +93,9 @@ Google 로그인 화면이 나오면 **방송에 쓰는 Google 계정**으로 �
 열린 창의 오른쪽 위에서 **New project (새 프로젝트)** 를 누릅니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![New project 버튼](images/public/key-04-new-project.png)
+[![New project 버튼](images/public/key-04-new-project.png)](images/public/key-04-new-project.png)
 
 </div>
 </div>
@@ -108,9 +108,9 @@ Google 로그인 화면이 나오면 **방송에 쓰는 Google 계정**으로 �
 **Project name (프로젝트 이름)** 칸에 `requesthub`라고 적고 **Create (만들기)** 를 누릅니다. 다른 칸은 그대로 둡니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![프로젝트 이름을 적고 Create를 누르는 순서](images/public/key-05-name.png)
+[![프로젝트 이름을 적고 Create를 누르는 순서](images/public/key-05-name.png)](images/public/key-05-name.png)
 
 </div>
 </div>
@@ -123,9 +123,9 @@ Google 로그인 화면이 나오면 **방송에 쓰는 Google 계정**으로 �
 잠시 기다리면 오른쪽 위에 알림이 나옵니다. **Select Project (프로젝트 선택)** 를 누릅니다. 알림이 안 보이면 오른쪽 위의 종 모양을 누르세요.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![알림의 Select Project 버튼](images/public/key-06-select-project.png)
+[![알림의 Select Project 버튼](images/public/key-06-select-project.png)](images/public/key-06-select-project.png)
 
 </div>
 </div>
@@ -138,9 +138,9 @@ Google 로그인 화면이 나오면 **방송에 쓰는 Google 계정**으로 �
 왼쪽 위 버튼에 `requesthub`가 보이는지 확인합니다. 다른 이름이 보이면 그 버튼을 누르고 목록에서 `requesthub`를 고르세요.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![왼쪽 위에 새 프로젝트 이름이 나온 모습](images/public/key-07-check-project.png)
+[![왼쪽 위에 새 프로젝트 이름이 나온 모습](images/public/key-07-check-project.png)](images/public/key-07-check-project.png)
 
 </div>
 </div>
@@ -155,9 +155,9 @@ Google 로그인 화면이 나오면 **방송에 쓰는 Google 계정**으로 �
 같은 화면을 아래로 조금 내려 **APIs & Services (API 및 서비스)** 를 누릅니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![APIs & Services 버튼](images/public/key-08-apis-services.png)
+[![APIs & Services 버튼](images/public/key-08-apis-services.png)](images/public/key-08-apis-services.png)
 
 </div>
 </div>
@@ -170,9 +170,9 @@ Google 로그인 화면이 나오면 **방송에 쓰는 Google 계정**으로 �
 왼쪽 메뉴에서 **Library (라이브러리)** 를 누릅니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![왼쪽 메뉴의 Library](images/public/key-09-library.png)
+[![왼쪽 메뉴의 Library](images/public/key-09-library.png)](images/public/key-09-library.png)
 
 </div>
 </div>
@@ -185,9 +185,9 @@ Google 로그인 화면이 나오면 **방송에 쓰는 Google 계정**으로 �
 가운데 검색칸에 `youtube`라고 적습니다. 아래에 나오는 목록에서 **youtube data api v3**를 누릅니다. 비슷한 이름이 많으니 `data`와 `v3`가 있는지 보세요.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![youtube를 적고 youtube data api v3를 누르는 순서](images/public/key-10-search-api.png)
+[![youtube를 적고 youtube data api v3를 누르는 순서](images/public/key-10-search-api.png)](images/public/key-10-search-api.png)
 
 </div>
 </div>
@@ -200,9 +200,9 @@ Google 로그인 화면이 나오면 **방송에 쓰는 Google 계정**으로 �
 검색 결과에서 빨간 YouTube 그림이 있는 **YouTube Data API v3**를 누릅니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![검색 결과의 YouTube Data API v3](images/public/key-11-result.png)
+[![검색 결과의 YouTube Data API v3](images/public/key-11-result.png)](images/public/key-11-result.png)
 
 </div>
 </div>
@@ -215,9 +215,9 @@ Google 로그인 화면이 나오면 **방송에 쓰는 Google 계정**으로 �
 파란 **Enable (사용)** 버튼을 누르고 화면이 바뀔 때까지 기다립니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![Enable 버튼](images/public/key-12-enable.png)
+[![Enable 버튼](images/public/key-12-enable.png)](images/public/key-12-enable.png)
 
 </div>
 </div>
@@ -230,9 +230,9 @@ Google 로그인 화면이 나오면 **방송에 쓰는 Google 계정**으로 �
 위쪽에 **Disable API (API 사용 중지)** 버튼이 보이면 잘 켜진 것입니다. 이 버튼은 누르지 마세요. 이어서 왼쪽 메뉴의 **Credentials (사용자 인증 정보)** 를 누릅니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![Disable API가 보이는지 확인하고 Credentials를 누르는 순서](images/public/key-13-credentials.png)
+[![Disable API가 보이는지 확인하고 Credentials를 누르는 순서](images/public/key-13-credentials.png)](images/public/key-13-credentials.png)
 
 </div>
 </div>
@@ -247,9 +247,9 @@ Google 로그인 화면이 나오면 **방송에 쓰는 Google 계정**으로 �
 위쪽의 **Create credentials (사용자 인증 정보 만들기)** 를 누릅니다. 노란색 안내는 무시해도 됩니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![Create credentials 버튼](images/public/key-14-create-credentials.png)
+[![Create credentials 버튼](images/public/key-14-create-credentials.png)](images/public/key-14-create-credentials.png)
 
 </div>
 </div>
@@ -262,9 +262,9 @@ Google 로그인 화면이 나오면 **방송에 쓰는 Google 계정**으로 �
 펼쳐진 목록에서 맨 위의 **API key (API 키)** 를 누릅니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![목록의 API key](images/public/key-15-api-key.png)
+[![목록의 API key](images/public/key-15-api-key.png)](images/public/key-15-api-key.png)
 
 </div>
 </div>
@@ -277,9 +277,9 @@ Google 로그인 화면이 나오면 **방송에 쓰는 Google 계정**으로 �
 오른쪽에 창이 열립니다. **Name (이름)** 칸에 `requesthub`라고 적습니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![API 키 이름을 적는 칸](images/public/key-16-key-name.png)
+[![API 키 이름을 적는 칸](images/public/key-16-key-name.png)](images/public/key-16-key-name.png)
 
 </div>
 </div>
@@ -294,9 +294,9 @@ Google 로그인 화면이 나오면 **방송에 쓰는 Google 계정**으로 �
 목록에 `YouTube Data API v3`가 없으면 13단계의 **Enable (사용)** 이 안 된 것입니다. 9단계부터 다시 해 주세요.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![목록에서 YouTube Data API v3 하나만 체크하고 OK를 누르는 순서](images/public/key-17-choose-api.png)
+[![목록에서 YouTube Data API v3 하나만 체크하고 OK를 누르는 순서](images/public/key-17-choose-api.png)](images/public/key-17-choose-api.png)
 
 </div>
 </div>
@@ -309,9 +309,9 @@ Google 로그인 화면이 나오면 **방송에 쓰는 Google 계정**으로 �
 창을 아래로 내려 **Application restrictions (애플리케이션 제한사항)** 가 **None (없음)** 인지 확인하고 **Create (만들기)** 를 누릅니다. **Websites** 같은 다른 것은 고르지 마세요. Request Hub에서 키가 막힐 수 있습니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![None을 고르고 Create를 누르는 순서](images/public/key-18-none-create.png)
+[![None을 고르고 Create를 누르는 순서](images/public/key-18-none-create.png)](images/public/key-18-none-create.png)
 
 </div>
 </div>
@@ -326,9 +326,9 @@ Google 로그인 화면이 나오면 **방송에 쓰는 Google 계정**으로 �
 **API key created (API 키 생성 완료)** 창이 나오면 다 된 것입니다. 네모 두 개가 겹친 모양의 버튼을 눌러 키를 복사하고, 바로 아래 [카드키 만들기](#cardkey)로 가서 붙여 넣습니다. (키보드의 `Ctrl`을 누른 채 `V`)
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![API 키를 복사하는 버튼](images/public/key-19-copy.png)
+[![API 키를 복사하는 버튼](images/public/key-19-copy.png)](images/public/key-19-copy.png)
 
 </div>
 </div>
@@ -339,9 +339,9 @@ Google 로그인 화면이 나오면 **방송에 쓰는 Google 계정**으로 �
 **창을 이미 닫았다면** 왼쪽 메뉴의 **Credentials (사용자 인증 정보)** 에서 방금 만든 키의 오른쪽 끝에 있는 **Show key (키 표시)** 를 누르세요. 키를 다시 볼 수 있습니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![키 목록의 Show key 버튼](images/public/key-20-show-key.png)
+[![키 목록의 Show key 버튼](images/public/key-20-show-key.png)](images/public/key-20-show-key.png)
 
 </div>
 </div>
@@ -423,23 +423,21 @@ OAuth 클라이언트가 없어도 채팅 신청, 대기열, 방송 화면, 후�
 - 신청 결과나 레벨 조회를 **채팅 답글**로 보내기 (방송인의 Google 로그인)
 - 시청자가 [신청 페이지](public.md)에서 YouTube 계정으로 로그인해 직접 신청하기, 신청 페이지 주소를 채팅에 올리기
 
-왼쪽 그림을 보면서 한 단계씩 따라 하세요. [API 키](#api-key)를 만든 것과 **같은 프로젝트**에서 합니다. 이메일과 비밀번호 같은 개인 정보는 회색으로 가렸습니다.
+왼쪽 그림을 보면서 한 단계씩 따라 하세요. 화면이 바뀌는 단계에서는 그림 위쪽에 전체 화면이, 아래쪽에 누를 곳을 크게 본 모습이 나옵니다. 그림을 누르면 더 크게 볼 수 있습니다. [API 키](#api-key)를 만든 것과 **같은 프로젝트**에서 합니다. 이메일과 비밀번호 같은 개인 정보는 회색으로 가렸습니다.
 
-#### 가. 동의 화면 만들기
+#### 가. Google Cloud에 들어가기
 
 <div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
 <div style="flex:1 1 230px" markdown="1">
 
 **1단계**
 
-[Google Cloud 콘솔](https://console.cloud.google.com/)에 들어가 왼쪽 위에 `requesthub` 프로젝트가 보이는지 확인합니다. **API 및 서비스 (APIs & Services)** 를 누르고 왼쪽 메뉴에서 **OAuth 동의 화면 (OAuth consent screen)** 을 누릅니다.
-
-찾기 어려우면 [이 링크](https://console.cloud.google.com/auth/overview)를 누르세요.
+Google에서 `gcp console`을 검색하고 **Google Cloud Console**을 누릅니다. 제목 위의 주소가 `cloud.google.com`인지 꼭 확인하세요. 검색이 어려우면 [이 링크](https://console.cloud.google.com/)를 누르고 3단계로 가도 됩니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![왼쪽 메뉴의 OAuth 동의 화면](images/public/oauth-01-menu.png)
+[![검색 결과에서 Google Cloud Console을 누르는 위치](images/public/key-01-search.png)](images/public/key-01-search.png)
 
 </div>
 </div>
@@ -449,12 +447,12 @@ OAuth 클라이언트가 없어도 채팅 신청, 대기열, 방송 화면, 후�
 
 **2단계**
 
-**시작하기**를 누릅니다. 이 버튼이 없으면 이미 만들어 둔 것이니 8단계로 갑니다.
+파란 **Go to my console** 버튼을 누릅니다. 로그인 화면이 나오면 API 키를 만들 때 쓴 **같은 Google 계정**으로 로그인합니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![시작하기 버튼](images/public/oauth-02-start.png)
+[![Go to my console 버튼](images/public/key-02-go-console.png)](images/public/key-02-go-console.png)
 
 </div>
 </div>
@@ -464,12 +462,12 @@ OAuth 클라이언트가 없어도 채팅 신청, 대기열, 방송 화면, 후�
 
 **3단계**
 
-앱 이름에 `requesthub`라고 적습니다. Google이나 YouTube라는 말은 넣지 마세요. **사용자 지원 이메일** 칸을 눌러 목록에서 내 이메일을 고르고 **다음**을 누릅니다.
+왼쪽 위 버튼에 API 키를 만든 프로젝트(`requesthub`)가 보이는지 확인합니다. 다른 이름이 보이면 그 버튼을 누르고 목록에서 `requesthub`를 고르세요.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![앱 이름과 이메일을 넣고 다음을 누르는 순서](images/public/oauth-03-app-info.png)
+[![왼쪽 위에 requesthub 프로젝트가 나온 모습](images/public/key-07-check-project.png)](images/public/key-07-check-project.png)
 
 </div>
 </div>
@@ -479,27 +477,31 @@ OAuth 클라이언트가 없어도 채팅 신청, 대기열, 방송 화면, 후�
 
 **4단계**
 
-**외부**를 고르고 **다음**을 누릅니다.
+같은 화면을 아래로 조금 내려 **API 및 서비스 (APIs & Services)** 를 누릅니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![외부를 고르고 다음을 누르는 순서](images/public/oauth-04-external.png)
+[![API 및 서비스 버튼](images/public/key-08-apis-services.png)](images/public/key-08-apis-services.png)
 
 </div>
 </div>
+
+#### 나. 동의 화면 만들기
 
 <div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
 <div style="flex:1 1 230px" markdown="1">
 
 **5단계**
 
-Google이 알림을 보낼 내 이메일 주소를 적고 **다음**을 누릅니다.
+**API 및 서비스** 화면의 왼쪽 메뉴에서 **OAuth 동의 화면 (OAuth consent screen)** 을 누릅니다.
+
+찾기 어려우면 [이 링크](https://console.cloud.google.com/auth/overview)를 누르세요.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![연락처 이메일을 적고 다음을 누르는 순서](images/public/oauth-05-contact.png)
+[![왼쪽 메뉴의 OAuth 동의 화면](images/public/oauth-01-menu.png)](images/public/oauth-01-menu.png)
 
 </div>
 </div>
@@ -509,12 +511,12 @@ Google이 알림을 보낼 내 이메일 주소를 적고 **다음**을 누릅�
 
 **6단계**
 
-정책에 동의하는 칸을 체크하고 **계속**을 누릅니다.
+**시작하기**를 누릅니다. 이 버튼이 없으면 이미 만들어 둔 것이니 12단계로 갑니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![동의 칸을 체크하고 계속을 누르는 순서](images/public/oauth-06-agree.png)
+[![시작하기 버튼](images/public/oauth-02-start.png)](images/public/oauth-02-start.png)
 
 </div>
 </div>
@@ -524,46 +526,42 @@ Google이 알림을 보낼 내 이메일 주소를 적고 **다음**을 누릅�
 
 **7단계**
 
-네 가지에 모두 체크 표시가 있으면 **만들기**를 누르고 잠시 기다립니다.
+앱 이름에 `requesthub`라고 적습니다. Google이나 YouTube라는 말은 넣지 마세요. **사용자 지원 이메일** 칸을 눌러 목록에서 내 이메일을 고르고 **다음**을 누릅니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![만들기 버튼](images/public/oauth-07-create.png)
+[![앱 이름과 이메일을 넣고 다음을 누르는 순서](images/public/oauth-03-app-info.png)](images/public/oauth-03-app-info.png)
 
 </div>
 </div>
-
-#### 나. 로그인할 계정 허락하기
 
 <div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
 <div style="flex:1 1 230px" markdown="1">
 
 **8단계**
 
-왼쪽 메뉴에서 **대상**을 누릅니다. 아래쪽의 **테스트 사용자**에서 **사용자 추가**를 누르고, 방송 계정의 이메일을 적어 저장합니다. 여기에 없는 계정은 로그인할 수 없습니다.
+**외부**를 고르고 **다음**을 누릅니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![왼쪽 메뉴의 대상](images/public/oauth-08-audience.png)
+[![외부를 고르고 다음을 누르는 순서](images/public/oauth-04-external.png)](images/public/oauth-04-external.png)
 
 </div>
 </div>
-
-#### 다. 클라이언트 만들기
 
 <div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
 <div style="flex:1 1 230px" markdown="1">
 
 **9단계**
 
-왼쪽 메뉴에서 **클라이언트**를 누르고, 위쪽의 **클라이언트 만들기**를 누릅니다. 처음이면 목록은 비어 있습니다.
+Google이 알림을 보낼 내 이메일 주소를 적고 **다음**을 누릅니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![클라이언트 메뉴와 클라이언트 만들기 버튼](images/public/oauth-09-clients.png)
+[![연락처 이메일을 적고 다음을 누르는 순서](images/public/oauth-05-contact.png)](images/public/oauth-05-contact.png)
 
 </div>
 </div>
@@ -573,12 +571,12 @@ Google이 알림을 보낼 내 이메일 주소를 적고 **다음**을 누릅�
 
 **10단계**
 
-**애플리케이션 유형** 칸을 눌러 **웹 애플리케이션**을 고릅니다. 다른 유형은 쓸 수 없습니다. 이름에는 `requesthub`라고 적습니다.
+정책에 동의하는 칸을 체크하고 **계속**을 누릅니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![웹 애플리케이션을 고르고 이름을 적는 순서](images/public/oauth-10-type.png)
+[![동의 칸을 체크하고 계속을 누르는 순서](images/public/oauth-06-agree.png)](images/public/oauth-06-agree.png)
 
 </div>
 </div>
@@ -588,31 +586,29 @@ Google이 알림을 보낼 내 이메일 주소를 적고 **다음**을 누릅�
 
 **11단계**
 
-아래로 내려 **승인된 리디렉션 URI**의 **URI 추가**를 누르고, 이 주소를 복사해 붙여 넣습니다. 한 글자도 다르면 안 됩니다.
-
-`http://localhost:8787/auth/callback`
-
-바로 위의 **승인된 JavaScript 원본**에도 똑같은 버튼이 있습니다. 그쪽은 비워 둡니다.
+네 가지에 모두 체크 표시가 있으면 **만들기**를 누르고 잠시 기다립니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![승인된 리디렉션 URI에 주소를 넣는 순서](images/public/oauth-11-redirect.png)
+[![만들기 버튼](images/public/oauth-07-create.png)](images/public/oauth-07-create.png)
 
 </div>
 </div>
+
+#### 다. 로그인할 계정 허락하기
 
 <div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
 <div style="flex:1 1 230px" markdown="1">
 
 **12단계**
 
-맨 아래까지 내려 **만들기**를 누릅니다. 다른 칸은 그대로 둡니다.
+왼쪽 메뉴에서 **대상**을 누릅니다. 아래로 내려 **테스트 사용자**에서 **Add users (사용자 추가)** 를 누릅니다. 한국어 화면에서도 이 버튼은 영어로 나올 수 있습니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![맨 아래의 만들기 버튼](images/public/oauth-12-create-client.png)
+[![대상 메뉴와 Add users 버튼](images/public/oauth-08-audience.png)](images/public/oauth-08-audience.png)
 
 </div>
 </div>
@@ -622,24 +618,105 @@ Google이 알림을 보낼 내 이메일 주소를 적고 **다음**을 누릅�
 
 **13단계**
 
-**OAuth 클라이언트 생성됨** 창이 나옵니다. 네모 두 개가 겹친 모양의 버튼으로 **클라이언트 ID**와 **클라이언트 보안 비밀번호**를 하나씩 복사해 14단계의 칸에 붙여 넣습니다.
-
-비밀번호는 **이 창에서만** 전부 보입니다. 두 개를 모두 붙여 넣기 전에는 창을 닫지 마세요. 비밀번호 칸이 아직 없으면 잠시 기다려 보세요.
+오른쪽에 열린 **사용자 추가** 창에 방송 계정의 이메일을 적고 **저장**을 누릅니다. 여기에 넣지 않은 계정은 로그인할 수 없습니다.
 
 </div>
-<div style="flex:1.25 1 300px" markdown="1">
+<div style="flex:2 1 340px" markdown="1">
 
-![클라이언트 ID와 보안 비밀번호를 복사하는 버튼](images/public/oauth-13-copy.png)
+[![이메일을 적고 저장을 누르는 순서](images/public/oauth-10-test-email.png)](images/public/oauth-10-test-email.png)
 
 </div>
 </div>
 
-#### 라. Request Hub에 넣기
+#### 라. 클라이언트 만들기
 
 <div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
 <div style="flex:1 1 230px" markdown="1">
 
 **14단계**
+
+왼쪽 메뉴에서 **클라이언트**를 누르고, 위쪽의 **클라이언트 만들기**를 누릅니다. 처음이면 목록은 비어 있습니다.
+
+</div>
+<div style="flex:2 1 340px" markdown="1">
+
+[![클라이언트 메뉴와 클라이언트 만들기 버튼](images/public/oauth-11-clients.png)](images/public/oauth-11-clients.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**15단계**
+
+**애플리케이션 유형** 칸을 눌러 **웹 애플리케이션**을 고릅니다. 다른 유형은 쓸 수 없습니다. 이름에는 `requesthub`라고 적습니다.
+
+</div>
+<div style="flex:2 1 340px" markdown="1">
+
+[![웹 애플리케이션을 고르고 이름을 적는 순서](images/public/oauth-12-type.png)](images/public/oauth-12-type.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**16단계**
+
+아래로 내려 **승인된 리디렉션 URI**의 **URI 추가**를 누르고, 이 주소를 복사해 붙여 넣습니다. 한 글자도 다르면 안 됩니다.
+
+`http://localhost:8787/auth/callback`
+
+바로 위의 **승인된 JavaScript 원본**에도 똑같은 버튼이 있습니다. 그쪽은 비워 둡니다.
+
+</div>
+<div style="flex:2 1 340px" markdown="1">
+
+[![승인된 리디렉션 URI에 주소를 넣는 순서](images/public/oauth-13-redirect.png)](images/public/oauth-13-redirect.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**17단계**
+
+맨 아래까지 내려 **만들기**를 누릅니다. 다른 칸은 그대로 둡니다.
+
+</div>
+<div style="flex:2 1 340px" markdown="1">
+
+[![맨 아래의 만들기 버튼](images/public/oauth-14-create-client.png)](images/public/oauth-14-create-client.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**18단계**
+
+**OAuth 클라이언트 생성됨** 창이 나옵니다. 네모 두 개가 겹친 모양의 버튼으로 **클라이언트 ID**와 **클라이언트 보안 비밀번호**를 하나씩 복사해 19단계의 칸에 붙여 넣습니다.
+
+비밀번호는 **이 창에서만** 전부 보입니다. 두 개를 모두 붙여 넣기 전에는 창을 닫지 마세요. 비밀번호 칸이 아직 없으면 잠시 기다려 보세요.
+
+</div>
+<div style="flex:2 1 340px" markdown="1">
+
+[![클라이언트 ID와 보안 비밀번호를 복사하는 버튼](images/public/oauth-15-copy.png)](images/public/oauth-15-copy.png)
+
+</div>
+</div>
+
+#### 마. Request Hub에 넣기
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**19단계**
 
 복사한 값을 다음 중 한 곳에 붙여 넣습니다.
 
@@ -652,11 +729,11 @@ Google이 알림을 보낼 내 이메일 주소를 적고 **다음**을 누릅�
 <div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
 <div style="flex:1 1 230px" markdown="1">
 
-**15단계**
+**20단계**
 
 관리자 화면 **연결·설정 → YouTube·Google**에서 **Google 계정으로 로그인**을 누르고 방송 계정을 고릅니다. "확인되지 않은 앱" 경고가 나오면 내가 만든 앱이 맞는지 보고 계속 진행합니다.
 
-`redirect_uri_mismatch` 오류가 나오면 11단계의 주소를 다시 확인하세요. 방금 넣었다면 적용까지 5분에서 몇 시간이 걸릴 수 있습니다.
+`redirect_uri_mismatch` 오류가 나오면 16단계의 주소를 다시 확인하세요. 방금 넣었다면 적용까지 5분에서 몇 시간이 걸릴 수 있습니다.
 
 </div>
 </div>
@@ -668,7 +745,7 @@ Google이 알림을 보낼 내 이메일 주소를 적고 **다음**을 누릅�
 - 로그인 정보는 암호화해 최대 24시간만 보관하고, 지나면 Google에 폐기를 요청한 뒤 지웁니다. 다음 날에는 다시 로그인하면 됩니다.
 - 6개월 동안 쓰지 않은 OAuth 클라이언트는 Google이 자동으로 지웁니다. 지우기 30일 전에 이메일로 알려 줍니다.
 - 보안 비밀번호가 새어 나갔다고 생각되면 클라이언트 화면에서 새 비밀번호를 추가하고 옛 것을 사용 중지한 뒤, 카드키를 **기존 카드키 수정**으로 고쳐 주세요.
-- 시청자 신청 페이지를 쓸 때만 11단계에 주소를 하나 더 넣습니다. `https://내주소/request/auth` 모양이고, 실제 값은 관리자 화면 **신청 받기 → 웹 신청 → 2. 시청자 YouTube 로그인**에 나옵니다.
+- 시청자 신청 페이지를 쓸 때만 16단계에 주소를 하나 더 넣습니다. `https://내주소/request/auth` 모양이고, 실제 값은 관리자 화면 **신청 받기 → 웹 신청 → 2. 시청자 YouTube 로그인**에 나옵니다.
 - 보안 비밀번호를 복사하지 못하고 창을 닫았다면 클라이언트 화면에서 새 비밀번호를 추가하세요.
 - **JSON 다운로드**로 파일을 받는 것은 권장하지 않습니다. 비밀번호가 그대로 적힌 파일이 PC에 남기 때문입니다. 이미 받았다면 Request Hub에 불러온 뒤 파일을 지우고 휴지통도 비워 주세요.
 - 시청자 로그인을 쓰려면 [시청자 웹 신청](public.md#viewer-login)의 권한·테스트 사용자 설정도 해야 합니다.
