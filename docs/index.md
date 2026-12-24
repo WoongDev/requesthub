@@ -13,7 +13,7 @@ Request Hub는 직접 고른 곡이나 유튜브 라이브 채팅으로 들어�
 3. [후원 신청](donations.md): 유튜브 슈퍼챗, 투네이션 글 후원과 룰렛, 확인 필요 처리
 4. [설정](settings.md): 명령어와 신청 제한, 알림, 함께하는 사람, 파일과 곡 목록
 5. [방송 화면 꾸미기와 OBS](overlay.md): 프리셋, 블록, OBS 브라우저 소스, 랜덤 추첨 화면
-6. [시청자 웹 신청](public.md) (선택): 고정 외부 주소, 시청자 로그인
+6. [시청자 웹 신청](public.md) (선택): 외부 주소 연결, 시청자 로그인
 7. [보안과 자주 묻는 질문](security.md)
 8. [개인정보처리방침 (Privacy Policy)](privacy.md)
 
@@ -71,9 +71,9 @@ Request Hub는 직접 고른 곡이나 유튜브 라이브 채팅으로 들어�
 
 | 기능 | 필요한 것 | 설명서 |
 |---|---|---|
-| 시청자 신청 페이지 | 바뀌지 않는 바깥 주소를 이 PC로 넘겨주는 중계 프로그램 (Cloudflare 터널, ngrok 고정 도메인, 내 서버 등) | [시청자 웹 신청](public.md) |
+| 시청자 신청 페이지 | 바뀌지 않는 바깥 주소를 이 PC로 넘겨주는 터널 (Request Hub가 켜는 Cloudflare 터널, 또는 직접 켜 둔 서버) | [시청자 웹 신청](public.md) |
 | 시청자 YouTube 로그인 | OAuth 클라이언트에 리디렉션 URI 추가, 테스트 사용자 | [시청자 로그인](public.md#viewer-login) |
-| 내 도메인으로 고정 주소 만들기 | 도메인, Cloudflare 계정, 이 PC에 cloudflared 서비스 설치 | [고정 주소 만들기](public.md#fixed) |
+| 내 도메인으로 고정 주소 만들기 | 도메인, Cloudflare 계정, cloudflared 파일 하나 | [고정 주소 만들기](public.md#fixed) |
 
 ## 처음 한 번만 하는 일
 
