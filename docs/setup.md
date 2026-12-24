@@ -22,30 +22,30 @@ title: 준비하기
 
 ### 발급 순서
 
-그림은 Google Cloud 화면을 알아보기 쉽게 단순하게 그린 것이라, 실제 화면과 배치가 조금 다를 수 있습니다. 빨간 번호 순서대로 누르면 됩니다.
+빨간 번호 순서대로 누르면 됩니다. 그림은 영어 화면이고, 한국어로 쓰는 분은 괄호 안의 이름을 찾으세요. 이름이나 ID처럼 사람마다 다른 부분은 회색으로 가렸습니다.
 
-1. [Google Cloud 콘솔](https://console.cloud.google.com/)에 방송용 Google 계정으로 로그인합니다.
-2. 위쪽 프로젝트 선택 메뉴에서 **새 프로젝트**를 만듭니다. 이름은 아무거나 괜찮습니다. (예: `requesthub`)
+1. [Google Cloud 콘솔](https://console.cloud.google.com/)에 방송용 Google 계정으로 로그인합니다. 처음이면 약관에 동의하는 창이 먼저 나올 수 있습니다.
+2. 왼쪽 위의 프로젝트 이름을 누르고 **New project (새 프로젝트)** 로 프로젝트를 만듭니다. 이름은 아무거나 괜찮습니다. (예: `requesthub`) 다 만들어지면 오른쪽 위 알림에서 **Select Project**를 눌러 새 프로젝트로 바꿉니다.
 
-   ![프로젝트 선택 메뉴에서 새 프로젝트를 만드는 순서](images/public/key-1-project.png)
+   ![새 프로젝트를 만들고 알림에서 고르는 순서](images/public/key-1-project.png)
 
-3. 위쪽에 방금 만든 프로젝트가 골라져 있는지 보고, **API 및 서비스 → 라이브러리**에서 `YouTube Data API v3`를 찾아 **사용**을 누릅니다.
+3. 위쪽에 방금 만든 프로젝트 이름이 보이는지 확인하고, **APIs & Services (API 및 서비스) → Library (라이브러리)** 에서 `YouTube Data API v3`를 찾아 **Enable (사용)** 을 누릅니다.
 
-   ![라이브러리에서 YouTube Data API v3를 찾아 사용을 누르는 순서](images/public/key-2-enable.png)
+   ![라이브러리에서 YouTube Data API v3를 찾아 Enable을 누르는 순서](images/public/key-2-enable.png)
 
-4. **API 및 서비스 → 사용자 인증 정보 → 사용자 인증 정보 만들기 → API 키**를 누릅니다.
+4. **APIs & Services (API 및 서비스) → Credentials (사용자 인증 정보)** 에서 **Create credentials (사용자 인증 정보 만들기) → API key (API 키)** 를 누릅니다.
 
-   ![사용자 인증 정보 만들기에서 API 키를 고르는 순서](images/public/key-3-credentials.png)
+   ![Create credentials에서 API key를 고르는 순서](images/public/key-3-credentials.png)
 
-5. **API 제한사항**에서 **키 제한**을 고르고 `YouTube Data API v3` 하나만 체크한 뒤 **만들기**를 누릅니다. 애플리케이션 제한사항과 서비스 계정 항목은 건드리지 않습니다.
+5. 이름을 적고 **Select API restrictions (API 제한사항)** 목록에서 `YouTube Data API v3` 하나만 체크합니다. 아래의 **Application restrictions (애플리케이션 제한사항)** 는 **None (없음)** 으로 두고 **Create (만들기)** 를 누릅니다.
 
-   ![API 제한사항에서 YouTube Data API v3 하나만 체크하고 만들기를 누르는 순서](images/public/key-4-restrict.png)
+   ![YouTube Data API v3 하나만 체크하고 None으로 둔 뒤 Create를 누르는 순서](images/public/key-4-restrict.png)
 
-   목록에 `YouTube Data API v3`가 없으면 3번의 **사용**을 먼저 눌러야 합니다. 제한 없이 이미 만든 키는 **사용자 인증 정보**에서 키 이름을 눌러 같은 항목을 고르고 **저장**합니다.
+   Request Hub는 웹사이트가 아니라 PC 프로그램이라 **Websites**를 고르면 안 됩니다. 목록에 `YouTube Data API v3`가 없으면 3번의 **Enable (사용)** 을 먼저 눌러야 합니다. 제한 없이 이미 만든 키는 **Credentials (사용자 인증 정보)** 에서 키 이름을 눌러 같은 항목을 고르고 **Save (저장)** 를 누릅니다.
 
-6. **API 키 생성 완료** 창에 나온 키를 복사해 바로 [카드키 만들기](#cardkey)에 붙여 넣습니다.
+6. **API key created (API 키 생성 완료)** 창에 나온 키를 복사해 바로 [카드키 만들기](#cardkey)에 붙여 넣습니다. 창을 닫았다면 **Credentials (사용자 인증 정보)** 의 키 목록에서 **Show key (키 표시)** 를 누르면 다시 볼 수 있습니다.
 
-   ![만들어진 API 키를 복사하는 위치](images/public/key-5-copy.png)
+   ![만들어진 API 키를 복사하는 위치와 다시 보는 방법](images/public/key-5-copy.png)
 
 > API 키는 비밀번호와 같습니다. 화면 공유, 방송 화면, 메신저, GitHub 어디에도 그대로 올리지 마세요.
 
