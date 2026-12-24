@@ -107,7 +107,7 @@ RequestHub.exe와 cloudflared 파일을 새 PC의 같은 폴더에 두고, 1-4�
 
 **신청 받기 → 웹 신청 → 2. 시청자 YouTube 로그인**에 준비 방법이 실제 값과 복사 버튼으로 나옵니다. 그대로 Google Cloud 콘솔의 [OAuth 클라이언트](setup.md#oauth)에 넣으면 됩니다.
 
-![고정 주소의 로그인 준비](images/public/rh-login-direct.png)
+![시청자 YouTube 로그인 준비 화면](images/public/rh-login-direct.png)
 
 <div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
 <div style="flex:1 1 230px" markdown="1">
@@ -209,11 +209,11 @@ RequestHub.exe와 cloudflared 파일을 새 PC의 같은 폴더에 두고, 1-4�
 - **임시 주소를 쓰던 경우**: 저장된 `trycloudflare.com` 주소는 지워집니다. 위의 1번처럼 고정 주소를 마련해 새로 넣어 주세요. 예전에 등록한 `https://woongdev.github.io/requesthub/relay/` 리디렉션 URI는 더 쓰지 않습니다. 대신 `https://내주소/request/auth`를 등록합니다.
 - **터널 토큰을 Request Hub에 넣어 쓰던 경우**: 1.0.4부터 다시 그렇게 쓸 수 있습니다. 저장해 둔 주소가 있으면 **직접 등록**으로 시작하므로 **Cloudflare**를 고르고 **연결하기**를 한 번 누르세요. 같은 PC라면 저장해 둔 토큰을 그대로 씁니다.
 - **cloudflared를 Windows 서비스로 설치해 쓰던 경우**: **직접 등록**으로 두면 지금처럼 씁니다. Request Hub가 켜고 끄게 하려면 관리자 권한 명령 프롬프트에서 `cloudflared.exe service uninstall`로 서비스를 지운 뒤 **Cloudflare**로 연결하세요. 서비스를 남겨 두면 Request Hub를 꺼도 터널이 켜져 있습니다.
-- 옮긴 뒤 **신청 받기 → 웹 신청**에서 **바깥에서 열리는지 점검**을 눌러 확인합니다.
+- Cloudflare로 옮기면 연결된 뒤 바깥에서 열리는지 자동으로 점검합니다. 직접 등록으로 두었다면 **바깥에서 열리는지 점검**을 눌러 확인합니다.
 
 ## 3. 문제가 생기면 {#trouble}
 
-먼저 **바깥에서 열리는지 점검**을 눌러 보세요. ✕가 나온 줄에 무엇을 확인할지 적혀 있습니다.
+먼저 점검을 해 보세요. Cloudflare로 연결했다면 **다시 점검**, 직접 등록이라면 **바깥에서 열리는지 점검**을 누릅니다. (Cloudflare를 쓰는 중에 직접 등록의 점검 버튼을 누르면 직접 등록으로 바뀌고 터널이 꺼집니다) ✕가 나온 줄에 무엇을 확인할지 적혀 있습니다.
 
 | 증상 | 확인할 것 |
 |---|---|
@@ -221,7 +221,7 @@ RequestHub.exe와 cloudflared 파일을 새 PC의 같은 폴더에 두고, 1-4�
 | `DNS_PROBE_FINISHED_NXDOMAIN` (사이트에 연결할 수 없음) | 주소 철자가 산 도메인과 다르거나, 도메인이 아직 활성화되지 않았습니다. Cloudflare의 도메인 이름, 경로의 도메인, Request Hub의 외부 주소가 모두 같은지 한 글자씩 비교하세요. |
 | 502 Bad Gateway | Request Hub가 꺼져 있거나, 경로의 서비스가 `https://`로 되어 있습니다. `http://localhost:8787`로 고치세요. |
 | 530 오류, "cloudflared.exe가 꺼졌습니다" | 터널이 꺼져 있습니다. **1. 외부 주소 연결**에서 **다시 연결**을 누르세요. 직접 등록이라면 따로 켜 둔 터널 프로그램을 확인하세요. |
-| 토큰을 받아 주지 않는다고 나옴 | **바꾸기**를 눌러 1-2의 명령어나 토큰을 처음부터 끝까지 다시 복사해 넣으세요. |
+| "토큰을 확인해 주세요" | **바꾸기**를 눌러 1-2의 명령어나 토큰을 처음부터 끝까지 다시 복사해 넣으세요. |
 | 점검에서 "관리자 화면이 바깥에서 열립니다" | 중계 프로그램이 주소 이름을 localhost로 바꾸고 있습니다. 고치기 전에는 웹 신청을 켜지 마세요. |
 | "trycloudflare.com 임시 주소는 쓸 수 없습니다"라고 나옴 | 켤 때마다 바뀌는 주소입니다. 바뀌지 않는 고정 주소를 넣어 주세요. |
 | 신청 페이지의 로그인 버튼이 눌리지 않음 | OAuth 클라이언트를 등록하지 않았습니다. **연결·설정 → YouTube·Google → 방송인 Google 로그인**에서 등록하세요. |
