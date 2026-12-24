@@ -33,6 +33,10 @@ Get-FileHash .\CardKeyMaker.exe -Algorithm SHA256
 
 ## 빠른 시작
 
+**API 키 없이 바로 쓰기** (1.0.3부터): `RequestHub.exe`를 켜고 **API 키 없이 시작**을 누른 뒤, **방송 → 대기열**의 **곡 직접 등록**에서 곡을 검색해 넣습니다. 방송 화면, 랜덤 돌리기, 투네이션 후원도 됩니다.
+
+**YouTube 채팅으로 신청받기**: API 키가 필요합니다.
+
 1. Google Cloud에서 YouTube Data API v3 키를 만듭니다. ([준비하기](docs/setup.md))
 2. `CardKeyMaker.exe`로 카드키를 만듭니다.
 3. `RequestHub.exe`를 켜고 카드키와 비밀번호로 로그인합니다.
