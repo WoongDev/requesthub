@@ -22,30 +22,331 @@ title: 준비하기
 
 ### 발급 순서
 
-빨간 번호 순서대로 누르면 됩니다. 그림은 영어 화면이고, 한국어로 쓰는 분은 괄호 안의 이름을 찾으세요. 한국어 이름은 조금 다를 수 있으니 버튼의 위치도 함께 보세요. 이름이나 ID처럼 사람마다 다른 부분은 회색으로 가렸습니다.
+왼쪽 그림을 보면서 한 단계씩 따라 하세요. 휴대폰에서는 설명 아래에 그림이 나옵니다. 빨간 네모가 누르거나 적을 곳입니다. 그림은 영어 화면이고, 한국어로 쓰는 분은 괄호 안의 이름을 찾으세요. 한국어 이름은 조금 다를 수 있으니 버튼의 위치도 함께 보세요. 사람마다 다른 이름이나 ID는 회색으로 가렸습니다.
 
-1. [Google Cloud 콘솔](https://console.cloud.google.com/)에 방송용 Google 계정으로 로그인합니다. 처음이면 약관에 동의하는 창이 먼저 나올 수 있습니다.
-2. 왼쪽 위의 프로젝트 이름을 누르고(프로젝트가 하나도 없으면 **프로젝트 선택**이라고 나옵니다) **New project (새 프로젝트)** 를 누릅니다. 이름을 적고 **Create (만들기)** 를 누릅니다. 이름은 아무거나 괜찮습니다. (예: `requesthub`) 다 만들어지면 오른쪽 위 알림(종 모양)에서 **Select Project (프로젝트 선택)** 를 눌러 새 프로젝트로 바꿉니다.
+#### 가. Google Cloud에 들어가기
 
-   ![새 프로젝트를 만들고 알림에서 고르는 순서](images/public/key-1-project.png)
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
 
-3. 위쪽에 방금 만든 프로젝트 이름이 보이는지 확인하고, **APIs & Services (API 및 서비스) → Library (라이브러리)** 에서 `YouTube Data API v3`를 찾아 **Enable (사용)** 을 누릅니다.
+**1단계**
 
-   ![라이브러리에서 YouTube Data API v3를 찾아 Enable을 누르는 순서](images/public/key-2-enable.png)
+Google에서 `gcp console`을 검색하고 **Google Cloud Console**을 누릅니다. 제목 위의 주소가 `cloud.google.com`인지 꼭 확인하세요. 검색이 어려우면 [이 링크](https://console.cloud.google.com/)를 누르고 3단계로 가도 됩니다.
 
-4. **APIs & Services (API 및 서비스) → Credentials (사용자 인증 정보)** 에서 **Create credentials (사용자 인증 정보 만들기) → API key (API 키)** 를 누릅니다.
+</div>
+<div style="flex:1.25 1 300px" markdown="1">
 
-   ![Create credentials에서 API key를 고르는 순서](images/public/key-3-credentials.png)
+![검색 결과에서 Google Cloud Console을 누르는 위치](images/public/key-01-search.png)
 
-5. 이름을 적고 **Select API restrictions (API 제한사항)** 목록에서 `YouTube Data API v3` 하나만 체크하고 **OK (확인)** 를 누릅니다. 아래의 **Application restrictions (애플리케이션 제한사항)** 는 **None (없음)** 으로 두고 **Create (만들기)** 를 누릅니다.
+</div>
+</div>
 
-   ![YouTube Data API v3 하나만 체크하고 None으로 둔 뒤 Create를 누르는 순서](images/public/key-4-restrict.png)
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
 
-   Request Hub는 웹사이트가 아니라 PC 프로그램이라 **Websites**를 고르면 안 됩니다. 목록에 `YouTube Data API v3`가 없으면 3번의 **Enable (사용)** 을 먼저 눌러야 합니다. 제한 없이 이미 만든 키는 **Credentials (사용자 인증 정보)** 에서 키 이름을 누르고, API 제한사항을 **Restrict key (키 제한)** 로 바꿔 `YouTube Data API v3`만 고른 뒤 **Save (저장)** 를 누릅니다.
+**2단계**
 
-6. **API key created (API 키 생성 완료)** 창에 나온 키를 복사해 바로 [카드키 만들기](#cardkey)에 붙여 넣습니다. 창을 닫았다면 **Credentials (사용자 인증 정보)** 의 키 목록에서 **Show key (키 표시)** 를 누르면 다시 볼 수 있습니다.
+파란 **Go to my console** 버튼을 누릅니다.
 
-   ![만들어진 API 키를 복사하는 위치와 다시 보는 방법](images/public/key-5-copy.png)
+</div>
+<div style="flex:1.25 1 300px" markdown="1">
+
+![Go to my console 버튼](images/public/key-02-go-console.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**3단계**
+
+Google 로그인 화면이 나오면 **방송에 쓰는 Google 계정**으로 로그인합니다. 이미 로그인되어 있으면 나오지 않습니다. 처음 쓰는 계정이면 나라를 고르고 약관에 동의하는 창이 나올 수 있습니다. 나라를 고르고, 약관에 체크한 뒤 동의 버튼을 누르세요.
+
+무료 체험이나 카드 등록을 권하는 안내가 보여도 누르지 마세요. API 키를 만드는 데는 필요 없습니다.
+
+</div>
+</div>
+
+#### 나. 프로젝트 만들기
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**4단계**
+
+프로젝트는 API 키를 담아 두는 상자라고 생각하면 됩니다. 왼쪽 위, **Google Cloud** 글자 옆의 버튼을 누릅니다. 그림에는 `My Project`라고 되어 있지만 사람마다 다릅니다. 처음이면 **Select a project (프로젝트 선택)** 라고 나옵니다.
+
+</div>
+<div style="flex:1.25 1 300px" markdown="1">
+
+![왼쪽 위의 프로젝트 버튼](images/public/key-03-project-menu.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**5단계**
+
+열린 창의 오른쪽 위에서 **New project (새 프로젝트)** 를 누릅니다.
+
+</div>
+<div style="flex:1.25 1 300px" markdown="1">
+
+![New project 버튼](images/public/key-04-new-project.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**6단계**
+
+**Project name (프로젝트 이름)** 칸에 `requesthub`라고 적고 **Create (만들기)** 를 누릅니다. 다른 칸은 그대로 둡니다.
+
+</div>
+<div style="flex:1.25 1 300px" markdown="1">
+
+![프로젝트 이름을 적고 Create를 누르는 순서](images/public/key-05-name.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**7단계**
+
+잠시 기다리면 오른쪽 위에 알림이 나옵니다. **Select Project (프로젝트 선택)** 를 누릅니다. 알림이 안 보이면 오른쪽 위의 종 모양을 누르세요.
+
+</div>
+<div style="flex:1.25 1 300px" markdown="1">
+
+![알림의 Select Project 버튼](images/public/key-06-select-project.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**8단계**
+
+왼쪽 위 버튼에 `requesthub`가 보이는지 확인합니다. 다른 이름이 보이면 그 버튼을 누르고 목록에서 `requesthub`를 고르세요.
+
+</div>
+<div style="flex:1.25 1 300px" markdown="1">
+
+![왼쪽 위에 새 프로젝트 이름이 나온 모습](images/public/key-07-check-project.png)
+
+</div>
+</div>
+
+#### 다. YouTube 기능 켜기
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**9단계**
+
+같은 화면을 아래로 조금 내려 **APIs & Services (API 및 서비스)** 를 누릅니다.
+
+</div>
+<div style="flex:1.25 1 300px" markdown="1">
+
+![APIs & Services 버튼](images/public/key-08-apis-services.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**10단계**
+
+왼쪽 메뉴에서 **Library (라이브러리)** 를 누릅니다.
+
+</div>
+<div style="flex:1.25 1 300px" markdown="1">
+
+![왼쪽 메뉴의 Library](images/public/key-09-library.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**11단계**
+
+가운데 검색칸에 `youtube`라고 적습니다. 아래에 나오는 목록에서 **youtube data api v3**를 누릅니다. 비슷한 이름이 많으니 `data`와 `v3`가 있는지 보세요.
+
+</div>
+<div style="flex:1.25 1 300px" markdown="1">
+
+![youtube를 적고 youtube data api v3를 누르는 순서](images/public/key-10-search-api.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**12단계**
+
+검색 결과에서 빨간 YouTube 그림이 있는 **YouTube Data API v3**를 누릅니다.
+
+</div>
+<div style="flex:1.25 1 300px" markdown="1">
+
+![검색 결과의 YouTube Data API v3](images/public/key-11-result.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**13단계**
+
+파란 **Enable (사용)** 버튼을 누르고 화면이 바뀔 때까지 기다립니다.
+
+</div>
+<div style="flex:1.25 1 300px" markdown="1">
+
+![Enable 버튼](images/public/key-12-enable.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**14단계**
+
+위쪽에 **Disable API (API 사용 중지)** 버튼이 보이면 잘 켜진 것입니다. 이 버튼은 누르지 마세요. 이어서 왼쪽 메뉴의 **Credentials (사용자 인증 정보)** 를 누릅니다.
+
+</div>
+<div style="flex:1.25 1 300px" markdown="1">
+
+![Disable API가 보이는지 확인하고 Credentials를 누르는 순서](images/public/key-13-credentials.png)
+
+</div>
+</div>
+
+#### 라. API 키 만들기
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**15단계**
+
+위쪽의 **Create credentials (사용자 인증 정보 만들기)** 를 누릅니다. 노란색 안내는 무시해도 됩니다.
+
+</div>
+<div style="flex:1.25 1 300px" markdown="1">
+
+![Create credentials 버튼](images/public/key-14-create-credentials.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**16단계**
+
+펼쳐진 목록에서 맨 위의 **API key (API 키)** 를 누릅니다.
+
+</div>
+<div style="flex:1.25 1 300px" markdown="1">
+
+![목록의 API key](images/public/key-15-api-key.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**17단계**
+
+오른쪽에 창이 열립니다. **Name (이름)** 칸에 `requesthub`라고 적습니다.
+
+</div>
+<div style="flex:1.25 1 300px" markdown="1">
+
+![API 키 이름을 적는 칸](images/public/key-16-key-name.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**18단계**
+
+이 키로 YouTube만 쓸 수 있게 정합니다. **Select API restrictions (API 제한사항)** 칸을 눌러 목록을 열고, 맨 아래까지 내려 `YouTube Data API v3` 하나만 체크한 뒤 **OK (확인)** 를 누릅니다.
+
+목록에 `YouTube Data API v3`가 없으면 13단계의 **Enable (사용)** 이 안 된 것입니다. 9단계부터 다시 해 주세요.
+
+</div>
+<div style="flex:1.25 1 300px" markdown="1">
+
+![목록에서 YouTube Data API v3 하나만 체크하고 OK를 누르는 순서](images/public/key-17-choose-api.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**19단계**
+
+창을 아래로 내려 **Application restrictions (애플리케이션 제한사항)** 가 **None (없음)** 인지 확인하고 **Create (만들기)** 를 누릅니다. **Websites** 같은 다른 것은 고르지 마세요. Request Hub에서 키가 막힐 수 있습니다.
+
+</div>
+<div style="flex:1.25 1 300px" markdown="1">
+
+![None을 고르고 Create를 누르는 순서](images/public/key-18-none-create.png)
+
+</div>
+</div>
+
+#### 마. 키 복사하기
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**20단계**
+
+**API key created (API 키 생성 완료)** 창이 나오면 다 된 것입니다. 네모 두 개가 겹친 모양의 버튼을 눌러 키를 복사하고, 바로 아래 [카드키 만들기](#cardkey)로 가서 붙여 넣습니다. (키보드의 `Ctrl`을 누른 채 `V`)
+
+</div>
+<div style="flex:1.25 1 300px" markdown="1">
+
+![API 키를 복사하는 버튼](images/public/key-19-copy.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**창을 이미 닫았다면** 왼쪽 메뉴의 **Credentials (사용자 인증 정보)** 에서 방금 만든 키의 오른쪽 끝에 있는 **Show key (키 표시)** 를 누르세요. 키를 다시 볼 수 있습니다.
+
+</div>
+<div style="flex:1.25 1 300px" markdown="1">
+
+![키 목록의 Show key 버튼](images/public/key-20-show-key.png)
+
+</div>
+</div>
+
+**제한 없이 만든 키가 이미 있다면** **Credentials (사용자 인증 정보)** 에서 키 이름을 누르고, API 제한사항을 **Restrict key (키 제한)** 로 바꿔 `YouTube Data API v3`만 고른 뒤 **Save (저장)** 를 누릅니다.
 
 > API 키는 비밀번호와 같습니다. 화면 공유, 방송 화면, 메신저, GitHub 어디에도 그대로 올리지 마세요.
 
