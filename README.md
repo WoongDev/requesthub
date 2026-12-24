@@ -27,6 +27,10 @@ Get-FileHash .\CardKeyMaker.exe -Algorithm SHA256
 
 서명되지 않은 프로그램이라 처음 실행할 때 Windows SmartScreen이 경고할 수 있습니다. 값을 확인한 뒤 **추가 정보 → 실행**을 누르면 됩니다.
 
+## 업데이트
+
+1.0.2부터는 프로그램을 켜면 새 버전을 알려 주고, 그 자리에서 업데이트할 수 있습니다. ([업데이트](docs/settings.md#update)) 1.0.1 이하에서는 새 버전을 한 번 직접 받아 주세요.
+
 ## 빠른 시작
 
 1. Google Cloud에서 YouTube Data API v3 키를 만듭니다. ([준비하기](docs/setup.md))
@@ -43,7 +47,7 @@ Get-FileHash .\CardKeyMaker.exe -Algorithm SHA256
 
 ## 소스 코드
 
-이 저장소에는 설명서와 배포 파일만 있고 소스 코드는 올리지 않습니다.
+이 저장소에는 설명서와 배포 파일만 있고 소스 코드는 올리지 않습니다. `version.json`은 프로그램이 새 버전을 확인할 때 읽는 배포 정보입니다.
 
 ## 제3자 고지
 
