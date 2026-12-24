@@ -108,7 +108,7 @@ Request Hub는 이 PC의 `http://localhost:8787` 에서만 열립니다. 바깥�
 ![고정 주소의 로그인 준비](images/public/rh-login-direct.png)
 
 1. **클라이언트 → 승인된 리디렉션 URI**에 `https://내도메인/request/auth` 를 추가합니다. 방송인 로그인용 `http://localhost:8787/auth/callback` 은 그대로 둡니다.
-2. **브랜딩 → 승인된 도메인**에 화면에 나온 도메인을 추가합니다. (하위 도메인을 썼어도 `example.com`처럼 뒷부분만)
+2. **브랜딩 → 승인된 도메인**에 내 도메인이 있는지 확인합니다. 1번에서 주소를 넣으면 Google이 자동으로 추가합니다. 없을 때만 화면에 나온 도메인을 직접 넣으세요. (하위 도메인을 썼어도 `example.com`처럼 뒷부분만)
 3. **데이터 액세스 → 범위 추가 또는 삭제**에서 `…/auth/youtube.readonly`를 추가합니다.
 4. **대상 → 테스트 사용자**에 로그인할 시청자의 Google 계정을 추가합니다.
 
