@@ -5,14 +5,14 @@
 > 비공식 팬 제작 도구입니다. 펌프 잇 업 및 관련 상표는 각 권리자의 것입니다.
 
 - **사용 설명서**: https://woongdev.github.io/requesthub/
-- **내려받기**: 오른쪽 [Releases](../../releases)에서 최신 버전의 `RequestHub.exe`와 `CardKeyMaker.exe`
+- **내려받기**: 오른쪽 [Releases](../../releases)에서 최신 버전의 `RequestHub.exe`. YouTube API 키를 쓴다면 `CardKeyMaker.exe`도 받으세요.
 
 ## 들어 있는 프로그램
 
 | 파일 | 하는 일 |
 |---|---|
 | `RequestHub.exe` | 본 프로그램. 실행하면 트레이에 아이콘이 생기고 브라우저로 관리자 화면(`http://localhost:8787/`)이 열립니다. |
-| `CardKeyMaker.exe` | 카드키 생성기. YouTube API 키를 비밀번호로 암호화해 `.piukey` 파일로 만듭니다. 인터넷에 연결하지 않습니다. |
+| `CardKeyMaker.exe` | 카드키 생성기. YouTube API 키를 비밀번호로 암호화해 `.piukey` 파일로 만듭니다. 인터넷에 연결하지 않습니다. API 키 없이 쓴다면 받지 않아도 됩니다. |
 
 Windows 10/11 64비트에서 설치 없이 실행됩니다.
 

@@ -107,10 +107,77 @@ Request Hub는 이 PC의 `http://localhost:8787` 에서만 열립니다. 바깥�
 
 ![고정 주소의 로그인 준비](images/public/rh-login-direct.png)
 
-1. **클라이언트 → 승인된 리디렉션 URI**에 `https://내도메인/request/auth` 를 추가합니다. 방송인 로그인용 `http://localhost:8787/auth/callback` 은 그대로 둡니다.
-2. **브랜딩 → 승인된 도메인**에 화면에 나온 도메인을 추가합니다. (하위 도메인을 썼어도 `example.com`처럼 뒷부분만)
-3. **데이터 액세스 → 범위 추가 또는 삭제**에서 `…/auth/youtube.readonly`를 추가합니다.
-4. **대상 → 테스트 사용자**에 로그인할 시청자의 Google 계정을 추가합니다.
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**1단계**
+
+[Google Cloud 콘솔의 클라이언트 화면](https://console.cloud.google.com/auth/clients)을 열고, 왼쪽 위에 `requesthub` 프로젝트가 보이는지 확인합니다. 만들어 둔 클라이언트의 이름을 누릅니다. **승인된 리디렉션 URI**의 **URI 추가**를 눌러 `https://내도메인/request/auth`를 넣고 저장합니다. 방송인 로그인용 `http://localhost:8787/auth/callback`은 그대로 둡니다.
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**2단계**
+
+**브랜딩** 메뉴의 **승인된 도메인**에 내 도메인이 있는지 확인합니다. 1단계에서 주소를 넣으면 Google이 자동으로 추가합니다. 없을 때만 관리자 화면에 나온 도메인을 직접 넣으세요. (하위 도메인을 썼어도 `example.com`처럼 뒷부분만)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**3단계**
+
+왼쪽 메뉴에서 **데이터 액세스**를 누르고 **범위 추가 또는 삭제**를 누릅니다.
+
+</div>
+<div style="flex:2 1 340px" markdown="1">
+
+[![데이터 액세스 메뉴와 범위 추가 또는 삭제 버튼](images/public/oauth-v1-data-access.png)](images/public/oauth-v1-data-access.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**4단계**
+
+오른쪽에 표가 열립니다. 표 아래의 **>** 를 눌러 뒤쪽으로 넘기면서 `…/auth/youtube.readonly`를 찾아 체크합니다. 설명은 "YouTube 계정 보기"입니다. 이름이 비슷한 것이 많으니 끝이 `readonly`인지 보세요.
+
+표에 없으면 [YouTube Data API v3를 켰는지](setup.md#api-key) 확인하세요.
+
+</div>
+<div style="flex:2 1 340px" markdown="1">
+
+[![표를 끝까지 넘겨 youtube.readonly를 체크하는 순서](images/public/oauth-v2-scope.png)](images/public/oauth-v2-scope.png)
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**5단계**
+
+창의 맨 아래에서 **업데이트**를 누릅니다. 데이터 액세스 화면으로 돌아오면 아래쪽의 **저장**을 한 번 더 누릅니다.
+
+</div>
+</div>
+
+<div style="display:flex;flex-flow:row-reverse wrap;align-items:center;gap:0 24px;max-width:780px;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid rgba(128,128,128,.35)" markdown="1">
+<div style="flex:1 1 230px" markdown="1">
+
+**6단계**
+
+**대상 → 테스트 사용자**에 로그인할 시청자의 Google 계정을 추가합니다. 방법은 [OAuth 클라이언트](setup.md#oauth)의 12~13단계와 같습니다.
+
+</div>
+</div>
 
 ### 테스트 상태의 제한
 
@@ -137,7 +204,7 @@ Request Hub는 이 PC의 `http://localhost:8787` 에서만 열립니다. 바깥�
 | 점검에서 "관리자 화면이 바깥에서 열립니다" | 중계 프로그램이 주소 이름을 localhost로 바꾸고 있습니다. 고치기 전에는 웹 신청을 켜지 마세요. |
 | "trycloudflare.com 임시 주소는 쓸 수 없습니다"라고 나옴 | 켤 때마다 바뀌는 주소입니다. 바뀌지 않는 고정 주소를 넣어 주세요. |
 | 신청 페이지의 로그인 버튼이 눌리지 않음 | OAuth 클라이언트를 등록하지 않았습니다. **연결·설정 → YouTube·Google → 방송인 Google 로그인**에서 등록하세요. |
-| Google에서 "액세스 차단됨" 또는 `redirect_uri_mismatch` | 그 시청자가 테스트 사용자에 없거나, 리디렉션 URI가 빠졌습니다. [2번](#viewer-login) 화면의 값을 다시 복사해 넣으세요. |
+| Google에서 "액세스 차단됨" 또는 `redirect_uri_mismatch` | 그 시청자가 테스트 사용자에 없거나, 리디렉션 URI가 빠졌습니다. [2번](#viewer-login) 화면의 값을 다시 복사해 넣으세요. 방금 고쳤다면 적용까지 5분에서 몇 시간이 걸릴 수 있습니다. |
 | 신청 페이지가 "웹 신청 꺼짐" | **신청 받기 → 웹 신청**의 스위치가 꺼져 있습니다. |
 
 ![주소를 찾을 수 없음 오류](images/public/cf-nxdomain.png){: width="420"}
