@@ -40,7 +40,7 @@ Get-FileHash .\CardKeyMaker.exe -Algorithm SHA256
 1. Google Cloud에서 YouTube Data API v3 키를 만듭니다. ([준비하기](docs/setup.md))
 2. `CardKeyMaker.exe`로 카드키를 만듭니다.
 3. `RequestHub.exe`를 켜고 카드키와 비밀번호로 로그인합니다.
-4. **연결·설정 → YouTube·Google**에 라이브 주소를 넣습니다.
+4. **연결·설정 → YouTube**에 라이브 주소를 넣습니다.
 5. OBS 브라우저 소스에 `http://127.0.0.1:8787/overlay`를 넣습니다. 랜덤 돌리기 추첨 화면은 `http://127.0.0.1:8787/overlay/random`(1920×1080)입니다.
 
 화면마다 있는 **이 화면 도움말**(F1)과 카드의 **?**를 누르면 쓰는 방법이 나옵니다.
