@@ -27,6 +27,8 @@ Get-FileHash .\CardKeyMaker.exe -Algorithm SHA256
 
 서명되지 않은 프로그램이라 처음 실행할 때 Windows SmartScreen이 경고할 수 있습니다. 값을 확인한 뒤 **추가 정보 → 실행**을 누르면 됩니다.
 
+Windows 11의 **스마트 앱 컨트롤**이 켜진 PC에서는 실행이 아예 막힐 수 있습니다. 이때는 [스마트 앱 컨트롤이 막을 때](https://woongdev.github.io/requesthub/security.html#smart-app-control)를 보세요.
+
 ## 업데이트
 
 1.0.2부터는 프로그램을 켜면 새 버전을 알려 주고, 그 자리에서 업데이트할 수 있습니다. ([업데이트](docs/settings.md#update)) 1.0.1 이하에서는 새 버전을 한 번 직접 받아 주세요.

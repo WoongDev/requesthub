@@ -32,6 +32,7 @@ Request Hub는 직접 고른 곡이나 유튜브 라이브 채팅으로 들어�
 | `CardKeyMaker.exe` | 카드키 생성기. API 키를 내가 정한 비밀번호로 암호화해 `.piukey` 파일로 저장합니다. 인터넷에 연결하지 않습니다. API 키 없이 쓴다면 받지 않아도 됩니다. ([무엇이 필요한가요](setup.md#need)) |
 
 **필요한 환경**: Windows 10/11 64비트, 브라우저, OBS Studio(방송 화면용).
+Windows 11의 스마트 앱 컨트롤이 켜져 있으면 실행이 막힐 수 있습니다. ([막혔을 때](security.md#smart-app-control))
 포트 8787을 쓰므로 예전 Unity 신청곡 프로그램과 동시에 켤 수 없습니다.
 
 ## 메뉴는 네 개입니다
