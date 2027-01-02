@@ -93,6 +93,10 @@ Request Hub는 이 PC의 `http://localhost:8787` 에서만 열립니다. 바깥�
 
 RequestHub.exe와 cloudflared 파일을 새 PC의 같은 폴더에 두고, 1-4처럼 같은 토큰과 주소를 넣습니다. 주소가 같으므로 Cloudflare와 Google 설정은 다시 하지 않아도 됩니다.
 
+1.0.7부터는 [카드키](setup.md#cardkey)에 터널 토큰과 외부 주소를 넣어 둘 수 있습니다. 그 카드키로 로그인하면 두 칸이 채워져 있어 **연결하기**만 누르면 됩니다. 저절로 연결되지는 않습니다. cloudflared 파일은 카드키에 들어가지 않으니 PC마다 RequestHub.exe 옆에 두세요.
+
+![카드키 생성기의 외부 주소](images/public/rh-cardkey-tunnel.png)
+
 **두 PC에서 동시에 연결하지 마세요.** 시청자가 두 PC로 나뉘어 들어갑니다. 방송하는 PC에서만 켭니다.
 
 ### 직접 등록 {#manual}
